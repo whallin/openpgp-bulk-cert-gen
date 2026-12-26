@@ -104,3 +104,11 @@ Use `certificates.example.json` to see how to mix default and per-certificate se
 - Validate JSON syntax at https://jsonlint.com
 - Ensure UTF-8 encoding
 - Check for trailing commas
+
+## License
+
+[Mozilla Public License 2.0](LICENSE). Copyright (c) 2025-2026 William Hallin.
+
+You may use, copy, change and share this code, also commercially. If you distribute changed versions of its files, you must make their source available under MPL-2.0. You may not remove the license notices, and the license gives no rights to names or logos.
+
+Versions published earlier under AGPL-3.0 stay available under that license to anyone who received them.
